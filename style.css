@@ -1,0 +1,413 @@
+/* body {
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+    min-height: 100vh;        
+    margin: 0;
+    background-color: #f0f0f0;  /* Color de fondo opcional 
+} 
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.gameboy{
+    position:relative;
+    width: 600px;
+    margin: 20px auto;
+} */
+
+.ephesis-regular {
+  font-family: "Ephesis", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+body {
+    margin: 0;
+    background-image: url(imagenes/fondo9.jpeg);
+    /*
+     #f5d0e6;
+     #d8d6f7
+    */
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;  /* Solo ocupa parte de la pantalla */
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    position: fixed;     /* Se queda fijo abajo */
+    bottom: 0;
+    width: 100%;
+    background-color: transparent;
+}
+
+.gameboy {
+    position: relative;
+    width: 600px;
+}
+
+.fondo-gameboy{
+    width: 100%;
+    height: auto;/*mantener proporciones*/
+}
+
+.seccion-sup{
+   position: absolute;
+   top: 60px;       
+   left: 80px;     
+   width: 585px;    
+   height: 225px;  
+  
+   /* display: flex;
+   justify-content: center;  
+   align-items: center;    */
+
+   /* overflow: hidden; */
+    /*background-color: rgba(255, 0, 0, 0.3);  
+   border: 2px solid red; */
+}
+
+.personaje{
+    position: absolute; 
+    width: auto;
+    height: 100%;
+
+    top:-42px;
+    left:110px
+
+    /*display:bock;
+    margin: 0 auto; */
+
+}
+
+
+
+.botonesIzq{
+
+   position: absolute;
+   top: 375px;       
+   left: 30px;     
+   width: 87px;    
+   height: 265px;
+   z-index: 10;
+
+    /* background-color: rgba(255, 0, 0, 0.3);  
+    border: 2px solid red; */
+}
+
+.boton-redondo {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;  
+    border: 5px solid #d5a0c1;   
+    padding: 0;         
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tocar:hover {
+    border-color: rgb(173, 112, 150);
+    transform: scale(1.05);
+}
+
+.tocar:active {
+    border-color: rgb(173, 107, 148);
+    transform: scale(0.95);
+}
+
+
+
+.boton-redondo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.reiniciar{
+    position: absolute;
+    top:-46px;
+    left:2px;
+}
+
+
+.izq{
+    position: absolute;
+    top: 45px;
+    left:0px; 
+    width: 30px;
+    height: 24px; 
+    border-radius: 50% 0 0 50%;
+    border: 3px solid #d5a0c1;
+    padding: 0;
+    overflow: hidden;
+}
+
+
+.izq img{
+    width: 100%;   
+    height: 100%;
+    object-fit: cover; 
+}
+
+.der{
+    position: absolute;
+    top:43px;
+    left:19px; 
+    width: 44px;
+    height: 28px;
+    border-radius: 0 50% 50% 0;
+    border: 5px solid #d5a0c1;
+    padding: 0;
+    overflow: hidden;
+}
+
+.der img{
+    width: 100%;  
+    height: 100%;
+    object-fit: cover; 
+}
+
+.botonesDer{
+   position: absolute;
+   top: 310px;       
+   left: 440px;     
+   width: 135px;    
+   height: 200px;
+   z-index: 10;
+
+   /*background-color: rgba(255, 0, 0, 0.3);  
+    border: 2px solid red;*/
+}
+
+.ropa{
+    position: absolute;
+    top:25px;
+    left:45px;
+}
+
+.acce{
+    position: absolute;
+    top:109px;
+    left:45px;
+}
+
+.accePelo{
+    position: absolute;
+    top:68px;
+    left:80px;
+}
+
+.pelo{
+    position: absolute;
+    top:68px;
+    left:9px;
+}
+
+.pantalla-inf{
+   position: absolute;
+   top: 375px;       
+   left: 120px;     
+   width: 420px;    
+   height: 265px;
+}
+
+.op1{
+   position: absolute;
+   top: -7px;       
+   left: 0px;     
+   width: 80px;    
+   height: 80px;
+   
+   /*background-color: rgba(255, 255, 255, 0.641);  
+    border: 2px solid rgb(55, 0, 255);   */
+}
+
+.op2{
+   position: absolute;
+   top: -7px;       
+   left: 105px;     
+   width: 80px;    
+   height: 80px;
+/*background-color: rgba(255, 255, 255, 0.641);  
+    border: 2px solid rgb(55, 0, 255);   */  
+
+    /* resaltado */
+  border: 2px solid #d5a0c1;
+  border-radius: 8px;
+  background-color: rgba(213, 160, 193, 0.2);
+}
+
+.op3{
+   position: absolute;
+   top: -5px;       
+   left: 207px;     
+   width: 80px;    
+   height: 80px;
+
+     /*background-color: rgba(255, 255, 255, 0.641);  
+    border: 2px solid rgb(55, 0, 255);   */
+}
+
+/*
+para que quepa en la imagen
+*/
+
+.op1 img, .op2 img, .op3 img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+
+  /*transform: scale(2.0) translateX(-3px) translateY(-8px);*/
+}
+
+.img-ropa{
+  transform:  scale(2.0) translateX(-3px) translateY(-8px);
+}
+
+.img-pelo{
+  transform: scale(3.3) translateX(-5px) translateY(12px);
+}
+
+.img-acce{
+    transform: scale(1.0) translateX(3px) translateY(6px) 
+}
+
+.img-accePelo{
+  transform: scale(3.7) translateX(-5px) translateY(18px)
+}
+
+/*para mostrar en la pantalla superior en el personaje*/
+.capa {
+  position: absolute;
+  width: auto;
+  height: 100%;
+  top: -42px;
+  left: 110px;
+  /* empieza invisible, JS la muestra cuando hay algo */
+  display: none;
+}
+
+.quitar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    font-size: 20px;
+    color: #d5a0c1;
+    cursor: pointer;
+}
+
+
+.pintar{
+    position: absolute;
+    top:45px;
+    left:1350px;
+    width: 85px;    
+    height: 85px;
+}
+
+.foto{
+    position: absolute;
+    top:140px;
+    left:1350px;
+    width: 85px;    
+    height: 85px;
+}
+
+/*----------------------------------*/
+.modal-pintar {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.modal-pintar.oculto {
+  display: none;
+}
+
+.modal-contenido {
+  background: #fff0f5;
+  border-radius: 12px;
+  padding: 20px;
+  position: relative;
+  text-align: center;
+  border: 3px solid #d5a0c1;
+}
+
+.cerrar {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.canvas-wrapper {
+  position: relative;
+  width: 400px;
+  height: 500px;
+  margin: 0 auto;
+  border: 2px solid #d5a0c1;
+  background: white;
+}
+
+.guia-personaje {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  object-fit: contain;
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+#canvas-pintar {
+  position: absolute;
+  top: 0; left: 0;
+  cursor: crosshair;
+}
+
+.herramientas {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.herramientas button {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 2px solid #d5a0c1;
+  background: white;
+  cursor: pointer;
+}
+
+.herramientas button.modo-activo {
+  background-color: #d5a0c1;
+  color: white;
+}

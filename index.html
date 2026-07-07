@@ -1,0 +1,104 @@
+<!DOCTYPE html> 
+<html lang="es">
+  <head>
+    <title>Dress Up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ephesis&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+  </head>
+
+<body>
+<h1 class="ephesis-regular">Dress Up</h1>
+<!------------------------------->
+    <main> 
+      <div class="gameboy">
+        <img src="imagenes/gameboy.png" class="fondo-gameboy">
+        <div class="seccion-sup">
+            <img class="personaje" src="imagenes/personaje.png">
+            <!--Paso para ponerle la ropa al personaje, se pone las capas de ropa pero con la imagen vacia así se coloca luego-->
+            <img class="capa capa-ropa"     src="" alt="">
+            <img class="capa capa-pelo"     src="" alt="">
+            <img class="capa capa-acce"     src="" alt="">
+            <img class="capa capa-accePelo" src="" alt="">
+        </div>
+        <div class="seccion-inf">
+            <div class="botonesIzq">
+                <button class="boton-redondo reiniciar tocar">
+                    <img src="imagenes/botones/reiniciar.png" alt="reiniciar">
+                </button>
+                <button class="der tocar">
+                    <img src="imagenes/botones/der.png" alt="der">
+                </button>
+                <button class="izq tocar">
+                    <img src="imagenes/botones/izq.png" alt="izq">
+                </button>
+                
+            </div>
+            <div class="botonesDer">
+                <button class=" boton-redondo ropa tocar">
+                    <img src="imagenes/botones/ropa.png" alt="ropa">
+                </button>
+                <button class="boton-redondo acce tocar" id="btn-acce">
+                    <img src="imagenes/botones/acce.png" alt="acce">
+                </button>
+                <button class="boton-redondo accePelo tocar">
+                    <img src="imagenes/botones/accePelo.png" alt="accePelo">
+                </button>
+                <button class="boton-redondo pelo tocar" id="btn-pelo">
+                    <img src="imagenes/botones/pelo.png" alt="pelo">
+                </button> 
+            </div>
+            <div class="pantalla-inf">
+                <div class="op1"></div>
+                <div class="op2"></div>
+                <div class="op3"></div>
+            </div>
+        </div>
+      </div>
+
+
+      <div class="botones-esquina">
+            <button class="boton-redondo pintar tocar">
+                <img src="imagenes/botones/personalizar.png" alt="pintar">
+            </button>
+            <button class="boton-redondo foto tocar">
+                <img src="imagenes/botones/foto.png" alt="foto">
+            </button>
+      </div>
+
+
+     
+    </main>
+<!------------------------------->
+    <footer>
+      <p><small>
+        Primer programa - kathsup
+      </small>
+      </p>
+    </footer>
+<!------------------------------->
+<div id="modal-pintar" class="modal-pintar oculto">
+  <div class="modal-contenido">
+    <button id="cerrar-modal" class="cerrar">✕</button>
+    <h2 class="ephesis-regular">Personaliza tu vestuario</h2>
+    <div class="canvas-wrapper">
+      <img src="imagenes/personaje.png" class="guia-personaje" alt="guía">
+      <canvas id="canvas-pintar" width="400" height="500"></canvas>
+    </div>
+    <div class="herramientas">
+      <input type="color" id="color-pincel" value="#000000">
+      <input type="range" id="grosor-pincel" min="1" max="30" value="5">
+      <button id="modo-pincel" class="modo-activo">Pincel</button>
+      <button id="modo-balde">Balde</button>
+      <button id="borrar-canvas">Borrar</button>
+      <button id="guardar-dibujo">Guardar diseño</button>
+    </div>
+  </div>
+</div>
+<!------------------------------->
+    <!--1 PASOS PARA UNIR CON JAVASCRISPT, AL FINAL AGREGAR ESTA LINEA: -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src = "script.js"></script>
+  </body>
+</html>
